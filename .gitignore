@@ -1,0 +1,5 @@
+.venv/
+.vscode/
+pytorch/
+matplotlib_cheatsheet.md
+numpy_cheatsheet.md
