@@ -1,5 +1,9 @@
 .venv/
 .vscode/
 pytorch/
+data/
 matplotlib_cheatsheet.md
 numpy_cheatsheet.md
+python_documentation.md
+pytorch_documentation.md
+MNIST_WORKSHOP_WorkBook-2.ipynb
